@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infravane | DevOps &amp; Cloud Engineering</title>
+<meta name="claude:search" content="Company website for Infravane, a DevOps and cloud engineering team offering CI/CD, Kubernetes, Terraform, cloud security and monitoring services. One-page site with an animated deployment pipeline you can run, a service list, process steps, an interactive DevOps health-check quiz with a score, an FAQ and a contact form that opens WhatsApp. Agency landing page, services site.">
+<meta name="description" content="Infravane is a DevOps and cloud engineering team. We set up CI/CD, Kubernetes, Terraform, cloud security and monitoring on AWS and Azure for startups and growing businesses.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect x='1' y='1' width='12' height='12' rx='2' fill='%231d2bd8'/%3E%3Crect x='17' y='1' width='12' height='12' rx='2' fill='%231d2bd8' opacity='.55'/%3E%3Crect x='1' y='17' width='12' height='12' rx='2' fill='%231d2bd8' opacity='.55'/%3E%3Crect x='17' y='17' width='12' height='12' rx='2' fill='%231d2bd8' opacity='.25'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://infravane.github.io/">
+<meta property="og:title" content="Infravane | DevOps & Cloud Engineering">
+<meta property="og:description" content="CI/CD, Kubernetes, Terraform, cloud security and monitoring on AWS and Azure. Free DevOps health check.">
+<meta property="og:url" content="https://infravane.github.io/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Spectral:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf5);--soft:light-dark(#5b5a66,#a4a3b8);--blue:light-dark(#1d2bd8,#7d87ff);--deep:#121a8f;--panel:light-dark(#f3f4f8,#161827);--line:light-dark(#e2e3ea,#26283b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(48px,6vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--soft);font-size:17px;max-width:62ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font-family:Spectral,serif;font-size:23px;font-weight:600;text-decoration:none}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;color:var(--soft)}
+.links a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 16px;background:var(--blue);color:#fff}
+@media(max-width:760px){.links{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top" aria-label="Infravane home">
+    <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="12" height="12" rx="2" fill="var(--blue)"/><rect x="17" y="1" width="12" height="12" rx="2" fill="var(--blue)" opacity=".55"/><rect x="1" y="17" width="12" height="12" rx="2" fill="var(--blue)" opacity=".55"/><rect x="17" y="17" width="12" height="12" rx="2" fill="var(--blue)" opacity=".25"/></svg>
+    Infravane
+  </a>
+  <div class="links"><a href="#services">Services</a><a href="#process">How we work</a><a href="#check">Health check</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+  <a class="btn" href="#contact">Talk to us</a>
+</div></nav>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding-top:clamp(40px,6vw,80px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5vw,54px);color:#fff}
+.hero p{color:#cfd3ff;font-size:18px;margin-top:18px;max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cta .a{background:#fff;color:var(--deep)}
+.cta .b{border-color:#8f97ff;color:#fff}
+.hero ul{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;color:#cfd3ff;font-size:15px}
+.hero li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#5ef0b0;margin-right:8px;vertical-align:1px}
+.run{margin-top:22px;background:#5ef0b0;color:#08241a;min-height:44px;font-size:15px}
+.run:disabled{opacity:.7;cursor:progress}
+.hero .runlog{font-size:14px;margin-top:10px;color:#aab1ff;font-family:ui-monospace,Menlo,monospace}
+.stg circle{transition:fill .3s}
+.stg.on circle{fill:#5ef0b0}
+.stg.done circle{fill:#c9f7e5}
+#pod3{transition:fill .4s}
+.art{align-self:end}
+.art svg{display:block;width:100%;height:auto}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{margin-top:8px}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div style="padding-bottom:clamp(32px,5vw,72px)">
+      <h1>Ship faster. Run reliably. Sleep at night.</h1>
+      <p>Infravane is a team of DevOps and cloud engineers. We build your CI/CD, Kubernetes and cloud infrastructure, lock it down, and keep it watched, so your developers can focus on the product.</p>
+      <div class="cta">
+        <a class="btn a" href="#contact">Book a free consultation</a>
+        <a class="btn b" href="#check">Free DevOps health check</a>
+      </div>
+      <button class="btn run" id="run" type="button">▶ Run a live deploy</button>
+      <p class="runlog" id="runlog" aria-live="polite">Press the button to watch a pipeline ship a release.</p>
+      <ul><li>AWS &amp; Azure</li><li>Kubernetes (EKS / AKS)</li><li>Terraform</li><li>DevSecOps</li></ul>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 640 430" role="img" aria-label="Illustration of a deployment pipeline: code is committed, built, tested and scanned, then deployed to a Kubernetes cluster in the cloud and monitored">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b26b3"/><stop offset="1" stop-color="#2b39e0"/></linearGradient>
+          <linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe3ff"/></linearGradient>
+        </defs>
+        <rect x="0" y="0" width="640" height="430" rx="22" fill="url(#sky)"/>
+        <circle cx="560" cy="62" r="120" fill="#3443ea" opacity=".45"/>
+        <circle cx="90" cy="400" r="150" fill="#141d9c" opacity=".6"/>
+        <!-- cloud -->
+        <g transform="translate(330 46)">
+          <ellipse cx="150" cy="128" rx="150" ry="18" fill="#0f168a" opacity=".5"/>
+          <path d="M40 110 C10 110 0 80 22 66 C18 36 52 22 76 36 C88 8 138 2 156 30 C178 14 222 22 226 56 C258 56 272 92 252 110 Z" fill="url(#cl)"/>
+          <path d="M40 110 C24 110 14 102 12 92 C40 100 200 104 252 100 C252 106 248 110 240 110 Z" fill="#c7cdfb"/>
+          <text x="134" y="84" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#1d2bd8">AWS · Azure</text>
+          <!-- cluster nodes -->
+          <g transform="translate(58 134)">
+            <rect x="0" y="0" width="190" height="92" rx="12" fill="#0f168a"/>
+            <text x="12" y="20" font-family="Inter,sans-serif" font-size="12" fill="#aab1ff">Kubernetes cluster</text>
+            <g fill="#5ef0b0"><rect x="12" y="32" width="50" height="44" rx="7"/><rect x="70" y="32" width="50" height="44" rx="7"/><rect id="pod3" x="128" y="32" width="50" height="44" rx="7" fill="#ffd166"/></g>
+            <g fill="#0b6b4b" font-family="Inter,sans-serif" font-size="11" font-weight="700" text-anchor="middle"><text x="37" y="59">pod</text><text x="95" y="59">pod</text><text x="153" y="59" fill="#6b4a00">new</text></g>
+          </g>
+        </g>
+        <!-- pipeline track -->
+        <path d="M40 330 H520 Q560 330 560 290 V280" fill="none" stroke="#6f79ff" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+        <g font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+          <g class="stg" transform="translate(70 330)"><circle r="30" fill="#fff"/><path d="M-9 -7 L-15 0 L-9 7 M9 -7 L15 0 L9 7 M3 -10 L-3 10" stroke="#1d2bd8" stroke-width="3" fill="none" stroke-linecap="round"/><text y="52" fill="#fff">Commit</text></g>
+          <g class="stg" transform="translate(190 330)"><circle r="30" fill="#fff"/><rect x="-12" y="-12" width="24" height="24" rx="4" fill="none" stroke="#1d2bd8" stroke-width="3"/><path d="M-12 -2 H12 M0 -12 V12" stroke="#1d2bd8" stroke-width="3"/><text y="52" fill="#fff">Build</text></g>
+          <g class="stg" transform="translate(310 330)"><circle r="30" fill="#fff"/><path d="M-11 1 L-3 9 L12 -8" stroke="#1d2bd8" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text y="52" fill="#fff">Test</text></g>
+          <g class="stg" transform="translate(430 330)"><circle r="30" fill="#fff"/><path d="M0 -14 L12 -9 V1 C12 8 6 13 0 15 C-6 13 -12 8 -12 1 V-9 Z" fill="none" stroke="#1d2bd8" stroke-width="3" stroke-linejoin="round"/><text y="52" fill="#fff">Scan</text></g>
+          <g transform="translate(560 262)"><circle r="22" fill="#5ef0b0"/><path d="M0 9 V-9 M-7 -2 L0 -9 L7 -2" stroke="#0b6b4b" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+        </g>
+        <!-- monitor -->
+        <g transform="translate(42 70)">
+          <rect x="0" y="0" width="220" height="140" rx="14" fill="#fff"/>
+          <rect x="0" y="0" width="220" height="30" rx="14" fill="#e8eaff"/><rect x="0" y="16" width="220" height="14" fill="#e8eaff"/>
+          <circle cx="18" cy="15" r="4" fill="#ff6b6b"/><circle cx="32" cy="15" r="4" fill="#ffd166"/><circle cx="46" cy="15" r="4" fill="#5ef0b0"/>
+          <text x="66" y="20" font-family="Inter,sans-serif" font-size="11" fill="#5b5a66">uptime · latency · errors</text>
+          <polyline points="16,112 46,96 72,102 100,76 128,84 156,60 186,66 204,48" fill="none" stroke="#1d2bd8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+          <polyline points="16,124 46,120 72,122 100,114 128,118 156,110 186,112 204,106" fill="none" stroke="#5ef0b0" stroke-width="3" stroke-linejoin="round"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:2px;margin-top:40px;background:var(--line);border:2px solid var(--line);border-radius:16px;overflow:hidden}
+.svc article{background:var(--bg);padding:26px 24px 28px}
+.svc h3{font-size:23px;margin:14px 0 8px}
+.svc p{color:var(--soft);font-size:15.5px}
+.svc .tools{margin-top:12px;font-size:14px;color:var(--blue);font-weight:600}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--panel);display:grid;place-items:center}
+.ico svg{width:24px;height:24px;stroke:var(--blue);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<section class="band" id="services"><div class="wrap">
+  <h2>What we do</h2>
+  <p class="lede">From a first deployment to a fully automated, secure platform. Pick one service or hand us the whole thing.</p>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+.proc{background:var(--panel)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px;margin-top:40px;counter-reset:s}
+.steps div{background:var(--bg);border-radius:16px;padding:24px;border:1px solid var(--line)}
+.steps b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font-size:17px}
+.steps h3{font-size:22px;margin:16px 0 6px}
+.steps p{color:var(--soft);font-size:15.5px}
+</style>
+<section class="band proc" id="process"><div class="wrap">
+  <h2>How we work</h2>
+  <p class="lede">Simple, transparent and hands-on. You always know what is being built and why.</p>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chips span{padding:9px 15px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:15px;font-weight:500}
+.why{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:18px}
+.why li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px}
+.why svg{width:24px;height:24px;margin-top:2px}
+.why b{display:block;font-size:17px}
+.why span{color:var(--soft);font-size:15.5px}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="stack"><div class="wrap two">
+  <div>
+    <h2>Tools we work with</h2>
+    <p class="lede">We use proven, open and cloud-native tools, and we leave everything documented so your team can own it.</p>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div>
+    <h2>Why teams choose us</h2>
+    <ul class="why" id="why"></ul>
+  </div>
+</div></section>
+
+<style>
+.hc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:36px;align-items:start}
+.qs{display:grid;gap:10px}
+.q{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg)}
+.q span{font-size:15.5px}
+.tg{display:flex;flex:none;border-radius:10px;overflow:hidden;border:1.5px solid var(--line)}
+.tg button{font:600 14px Inter,sans-serif;min-width:58px;min-height:44px;border:0;background:var(--bg);color:var(--soft);cursor:pointer}
+.tg button[aria-pressed=true].y{background:#0b6b4b;color:#fff}
+.tg button[aria-pressed=true].n{background:#c0392b;color:#fff}
+.res{position:sticky;top:84px;background:var(--panel);border-radius:18px;padding:26px;border:1px solid var(--line)}
+.score{font:600 64px/1 Spectral,serif;color:var(--blue)}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden;margin:14px 0 6px}
+.bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .4s}
+.res h3{font-size:24px;margin-top:6px}
+.res ul{margin:14px 0 18px;padding-left:20px;color:var(--soft);font-size:15.5px}
+.res .btn{background:var(--blue);color:#fff;width:100%}
+@media(max-width:820px){.hc{grid-template-columns:minmax(0,1fr)}.res{position:static}}
+</style>
+<section class="band" id="check"><div class="wrap">
+  <h2>Free DevOps health check</h2>
+  <p class="lede">Answer 8 quick questions about your current setup. You get a score and the areas we would fix first. Nothing is stored.</p>
+  <div class="hc">
+    <div class="qs" id="qs"></div>
+    <aside class="res" aria-live="polite">
+      <div class="score"><span id="sc">0</span><small style="font-size:24px;color:var(--soft)"> / 100</small></div>
+      <div class="bar"><i id="bar"></i></div>
+      <h3 id="verdict">Answer the questions to see your score</h3>
+      <ul id="fix"></ul>
+      <a class="btn" id="hcSend" href="#contact">Get a free review of my setup</a>
+    </aside>
+  </div>
+</div></section>
+
+<style>
+.faq{background:var(--panel)}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+.faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--blue)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--soft);margin-top:10px;max-width:72ch}
+.faq .wrap{max-width:900px}
+</style>
+<section class="band faq" id="faq"><div class="wrap">
+  <h2>Common questions</h2>
+  <div id="fq" style="margin-top:24px"></div>
+</div></section>
+
+<style>
+.contact{background:var(--deep);color:#fff}
+.contact h2{color:#fff}
+.contact .lede{color:#cfd3ff}
+.ways{display:grid;gap:14px;margin-top:28px}
+.ways a{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:14px;background:#1c25a3;text-decoration:none}
+.ways a:hover{background:#2330b8}
+.ways small{display:block;color:#aab1ff;font-size:13px}
+.ways strong{font-size:17px}
+.ways svg{width:26px;height:26px;flex:none}
+form{background:#fff;color:#14110f;border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,textarea,select{font:16px Inter,system-ui,sans-serif;padding:12px 14px;border-radius:10px;border:1.5px solid #d4d6e4;background:#fff;color:#14110f;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+form .btn{background:#1d2bd8;color:#fff;width:100%}
+.note{font-size:13px;color:#5b5a66}
+#sent{display:none;font-size:15px;color:#0b6b4b;font-weight:600}
+</style>
+<section class="band contact" id="contact"><div class="wrap two">
+  <div>
+    <h2>Tell us what you need deployed</h2>
+    <p class="lede">A new app to put live, a slow or broken pipeline, a cloud bill that keeps growing, or a security review before an audit. Share a few lines and we will reply with how we would approach it. The first consultation is free.</p>
+    <div class="ways">
+      <a href="https://wa.me/917310418180" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#5ef0b0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>
+        <span><small>Call or WhatsApp</small><strong>+91 73104 18180</strong></span>
+      </a>
+      <a href="mailto:hello.infravane@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <span><small>Email us</small><strong>hello.infravane@gmail.com</strong></span>
+      </a>
+      <a href="https://www.linkedin.com/company/infravane/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#8f97ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+        <span><small>Message us on LinkedIn</small><strong>linkedin.com/company/infravane</strong></span>
+      </a>
+    </div>
+  </div>
+  <form id="f" novalidate>
+    <label for="nm">Your name<input id="nm" name="nm" autocomplete="name" required></label>
+    <label for="co">Company (optional)<input id="co" name="co" autocomplete="organization"></label>
+    <label for="nd">What do you need help with?
+      <select id="nd" name="nd">
+        <option>Deploy a new application</option>
+        <option>CI/CD pipeline setup or fix</option>
+        <option>Kubernetes / Docker</option>
+        <option>Terraform / infrastructure as code</option>
+        <option>Cloud security review</option>
+        <option>Monitoring and alerting</option>
+        <option>Cloud cost reduction</option>
+        <option>Something else</option>
+      </select>
+    </label>
+    <label for="ms">A few details<textarea id="ms" name="ms" placeholder="Your stack, cloud provider, timeline…"></textarea></label>
+    <button class="btn" type="submit">Send on WhatsApp</button>
+    <p id="sent">WhatsApp should open with your message. If it does not, call or WhatsApp +91 73104 18180, or email hello.infravane@gmail.com.</p>
+    <p class="note">Your message opens in WhatsApp so you can review it before sending. We do not store anything on this site.</p>
+  </form>
+</div></section>
+
+<style>
+footer{padding:28px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+footer a{text-decoration:none}
+</style>
+<footer>
+  <span>© <span id="yr"></span> Infravane · DevOps &amp; cloud engineering · Bengaluru, India</span>
+  <span><a href="#services">Services</a> · <a href="#process">How we work</a> · <a href="#contact">Contact</a></span>
+</footer>
+
+<script>
+{
+const I={
+ rocket:'<path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2M9 12l3 3M14 4c3 0 6 3 6 6l-6 6-6-6 6-6z"/><circle cx="15" cy="9" r="1.5"/>',
+ flow:'<circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h10M6 8l5 8M18 8l-5 8"/>',
+ box:'<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>',
+ code:'<path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>',
+ shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+ chart:'<path d="M4 20V4M4 20h16"/><path d="M7 15l4-4 3 3 5-6"/>',
+ cost:'<circle cx="12" cy="12" r="9"/><path d="M9 9h5a2 2 0 0 1 0 4h-4a2 2 0 0 0 0 4h5M12 6v2M12 16v2"/>',
+ move:'<path d="M4 12h14M14 7l5 5-5 5"/><path d="M4 5v14"/>'
+};
+const svc=[
+ ['rocket','DevOps setup from scratch','Take your app from a laptop to a production-ready environment with proper environments, access control and deployments.','AWS · Azure · Linux · Nginx'],
+ ['flow','CI/CD pipelines','Automated build, test and deploy on every push, with safe rollbacks. We also fix slow, flaky or broken pipelines.','Jenkins · GitHub Actions · Azure DevOps · ArgoCD'],
+ ['box','Kubernetes & containers','Containerise your services and run them on managed Kubernetes with Helm, auto-scaling and zero-downtime releases.','Docker · EKS · AKS · Helm'],
+ ['code','Infrastructure as code','Your whole cloud setup as version-controlled code: repeatable, reviewable and easy to recreate.','Terraform · Ansible'],
+ ['shield','Cloud security (DevSecOps)','Least-privilege IAM, threat detection, encryption and security scans built into your pipeline.','GuardDuty · Security Hub · KMS · WAF · Trivy · SonarQube'],
+ ['chart','Monitoring & alerting','Dashboards and alerts for uptime, latency, errors and resources, so you hear about problems before users do.','Prometheus · Grafana · Loki · CloudWatch'],
+ ['cost','Cloud cost optimisation','Find idle and oversized resources, right-size workloads and set budgets so the monthly bill stops surprising you.','AWS · Azure'],
+ ['move','Migrations & MLOps','Move to the cloud or to Kubernetes, and set up pipelines to deploy and version ML models reliably.','EKS · AKS · CI/CD for ML']
+];
+document.getElementById('svc').innerHTML=svc.map(([i,t,d,tl])=>`<article><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">${I[i]}</svg></div><h3>${t}</h3><p>${d}</p><div class="tools">${tl}</div></article>`).join('');
+const steps=[
+ ['Free consultation','A short call to understand your app, your cloud and what is hurting today.'],
+ ['Clear plan','A written plan with scope, timeline and cost, before any work starts.'],
+ ['Build & automate','We set it up in your cloud account, as code, with regular updates along the way.'],
+ ['Handover & support','Documentation and a walkthrough for your team, plus ongoing support if you want it.']
+];
+document.getElementById('steps').innerHTML=steps.map(([t,d],n)=>`<div><b>${n+1}</b><h3>${t}</h3><p>${d}</p></div>`).join('');
+document.getElementById('chips').innerHTML=['AWS','Microsoft Azure','Kubernetes','Docker','Helm','Terraform','Ansible','Jenkins','GitHub Actions','Azure DevOps','ArgoCD','Prometheus','Grafana','Loki','CloudWatch','SonarQube','Trivy','Linux','Nginx','Python','Bash'].map(t=>`<span>${t}</span>`).join('');
+const tick='<svg viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>';
+document.getElementById('why').innerHTML=[
+ ['Engineers, not salespeople','You talk directly to the engineers who build and run your setup.'],
+ ['Hands-on across industries','Our team has worked on fintech and NBFC, edtech, SaaS and AI/ML platforms.'],
+ ['Security built in','Security checks are part of every pipeline we build, not an afterthought.'],
+ ['You own everything','All infrastructure lives in your accounts, as code, fully documented.'],
+ ['Startup-friendly','Flexible scope: a one-time setup, a fix, or ongoing support.']
+].map(([t,d])=>`<li>${tick}<div><b>${t}</b><span>${d}</span></div></li>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* live deploy demo */
+const run=document.getElementById('run'),log=document.getElementById('runlog'),stg=[...document.querySelectorAll('.stg')],pod=document.getElementById('pod3');
+const msgs=['$ git push origin main','Building Docker image…','Running 142 tests… all passed','Security scan: 0 critical issues','Rolling out to Kubernetes… new pod healthy ✓ Deployed with zero downtime'];
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+run.addEventListener('click',async()=>{
+ run.disabled=true;stg.forEach(s=>s.classList.remove('on','done'));pod.setAttribute('fill','#ffd166');
+ for(let i=0;i<4;i++){stg[i].classList.add('on');log.textContent=msgs[i];await wait(900);stg[i].classList.replace('on','done');}
+ pod.setAttribute('fill','#5ef0b0');log.textContent=msgs[4];run.disabled=false;run.textContent='↻ Run it again';
+});
+
+/* health check */
+const Q=[
+ ['Deployments are automated (no manual SSH or copy-paste)','CI/CD pipelines'],
+ ['You can roll back a bad release in minutes','CI/CD pipelines'],
+ ['Infrastructure is defined as code (Terraform or similar)','Infrastructure as code'],
+ ['Apps run in containers (Docker / Kubernetes)','Kubernetes & containers'],
+ ['You get alerted before users report an outage','Monitoring & alerting'],
+ ['Cloud access uses least privilege and MFA everywhere','Cloud security (DevSecOps)'],
+ ['Code and images are scanned for vulnerabilities','Cloud security (DevSecOps)'],
+ ['You review the cloud bill and remove waste monthly','Cloud cost optimisation']
+];
+const ans=Array(Q.length).fill(null);
+const qs=document.getElementById('qs');
+qs.innerHTML=Q.map(([t],i)=>`<div class="q"><span>${t}</span><div class="tg" role="group" aria-label="${t}"><button type="button" class="y" data-i="${i}" data-v="1" aria-pressed="false">Yes</button><button type="button" class="n" data-i="${i}" data-v="0" aria-pressed="false">No</button></div></div>`).join('');
+const sc=document.getElementById('sc'),bar=document.getElementById('bar'),vd=document.getElementById('verdict'),fx=document.getElementById('fix'),hs=document.getElementById('hcSend');
+function upd(){
+ const done=ans.filter(a=>a!==null).length,yes=ans.filter(a=>a===1).length;
+ const s=Math.round(yes/Q.length*100);sc.textContent=s;bar.style.width=s+'%';
+ const gaps=[...new Set(Q.filter((q,i)=>ans[i]===0).map(q=>q[1]))];
+ if(!done){vd.textContent='Answer the questions to see your score';fx.innerHTML='';return}
+ vd.textContent=s>=85?'Strong setup. A review can still find quick wins.':s>=50?'Good start, with some clear gaps to close.':'High risk: releases and outages are likely costing you time.';
+ fx.innerHTML=gaps.length?gaps.map(g=>`<li>${g}</li>`).join(''):'<li>No gaps flagged so far</li>';
+ const txt=`Hi Infravane, I did your DevOps health check and scored ${s}/100.${gaps.length?' Areas to improve: '+gaps.join(', ')+'.':''} Can we talk?`;
+ hs.href='https://wa.me/917310418180?text='+encodeURIComponent(txt);hs.target='_blank';hs.rel='noopener';hs.textContent='Send my result on WhatsApp';
+}
+qs.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-i]');if(!b)return;
+ const i=+b.dataset.i;ans[i]=+b.dataset.v;
+ b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
+ upd();
+});
+
+/* faq */
+document.getElementById('fq').innerHTML=[
+ ['What kind of companies do you work with?','Mostly startups and small to mid-size product teams that want reliable deployments without hiring a full DevOps team yet.'],
+ ['Do you work in our cloud account?','Yes. Everything is built in your own AWS or Azure account and code repositories, so you keep full ownership and control.'],
+ ['Can you fix an existing setup instead of rebuilding it?','Yes. Many projects start as a fix: a failing pipeline, a slow deployment, an unstable cluster or a security gap.'],
+ ['How do you charge?','Either a fixed price for a clearly scoped project, or a monthly retainer for ongoing support. You get the scope and cost in writing before work starts.'],
+ ['How do we start?','Message us on WhatsApp or LinkedIn, or take the health check above. We will set up a free call to understand what you need.']
+].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+document.getElementById('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const nm=document.getElementById('nm');
+ if(!v('nm')){nm.focus();nm.style.borderColor='#d43c3c';return}
+ nm.style.borderColor='';
+ const txt=`Hi Infravane, I'm ${v('nm')}${v('co')?' from '+v('co'):''}.\nI need help with: ${v('nd')}.\n${v('ms')}`;
+ const a=document.createElement('a');a.href='https://wa.me/917310418180?text='+encodeURIComponent(txt);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+ document.getElementById('sent').style.display='block';
+});
+}
+</script>
+</body>
+</html>
